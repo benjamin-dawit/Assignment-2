@@ -3,4 +3,4 @@ I can demonstrate introductory structured programming skills by writing sequenti
 
 I created this program in Oct 8, 2026
 
-I didn't experience
+I didn't experience many problems or difficulty with this assignment and found it easy to do. Next time I will try to focus more on error finding and keeping the code from breaking(e.g. user enters "hi" as a grade instead of a number and the code fails)
